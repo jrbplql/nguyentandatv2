@@ -2,7 +2,7 @@
 -- FlowAuth console: normal
 LRM_IsUserPremium=false
 LRM_KeyTier="keyless"
-LRM_LinkedtiktokID="\048"
+LRM_LinkedDiscordID="\048"
 LRM_ScriptName="\090\101\110\104\117\098\098\102"
 LRM_TotalExecutions=0
 LRM_SecondsLeft=math.huge
@@ -20,11 +20,11 @@ do
     loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptpastebin/Blox-Fruits/refs/heads/main/core.luau"))()
     local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/ghimireaniket31-max/Scripts/refs/heads/main/Library/raw%20(9).txt"))()
 
-    local LOGO = "rbxassetid://124597459793133"
+    local LOGO = "rbxassetid://87008228366461"
 
     v = lib:CreateWindow({
         Title = "Tandat Hub Next Gen",
-        Subtitle = "https://tiktok.gg/Tandat-hub-official-1189265387217490051",
+        Subtitle = "https://discord.gg/Tandat-hub-official-1189265387217490051",
         Icon = LOGO,
         Keybind = Enum.KeyCode.LeftControl,
         ConfigurationSaving = {FolderName = "TandatHubNextGen"},
@@ -134,20 +134,20 @@ do
     -- tab order in the sidebar = creation order
     tbl.UpdateLog = v:MakeTab({Title = "Tab Update Log", Icon = "scroll-text"}) -- right below Home
     tbl.Info = v:MakeTab({Title = "Tab Info And Status", Icon = "Info"})
-    tbl.Main = v:MakeTab({Title = "Tab Farming", Icon = "rbxassetid://124597459793133"})
+    tbl.Main = v:MakeTab({Title = "Tab Farming", Icon = "rbxassetid://7733960981"})
     tbl.SecretQuest = v:MakeTab({Title = "Tab Secret Quest", Icon = "scroll"}) -- right below Farming
-    tbl.Settings = v:MakeTab({Title = "Tab Setting", Icon = "rbxassetid://124597459793133"})
-    tbl.Fish = v:MakeTab({Title = "Tab Fishing", Icon = "rbxassetid://124597459793133"})
-    tbl.Quests = v:MakeTab({Title = "Tab Quest And Item", Icon = "rbxassetid://124597459793133"})
+    tbl.Settings = v:MakeTab({Title = "Tab Setting", Icon = "rbxassetid://7734053495"})
+    tbl.Fish = v:MakeTab({Title = "Tab Fishing", Icon = "rbxassetid://127664059821666"})
+    tbl.Quests = v:MakeTab({Title = "Tab Quest And Item", Icon = "rbxassetid://13075622619"})
     tbl.SeaEvent = v:MakeTab({Title = "Tab Sea Event", Icon = "waves"})
-    tbl.Race = v:MakeTab({Title = "Tab Mirage And Race", Icon = "rbxassetid://124597459793133"})
+    tbl.Race = v:MakeTab({Title = "Tab Mirage And Race", Icon = "rbxassetid://11162889532"})
     tbl.Prehistoric = v:MakeTab({Title = "Tab Volcano Event", Icon = "tent"})
-    tbl.Esp = v:MakeTab({Title = "Tab Stats And Esp", Icon = "rbxassetid://124597459793133"})
-    tbl.Raids = v:MakeTab({Title = "Tab Fruit And Raid", Icon = "rbxassetid://124597459793133"})
-    tbl.Combat = v:MakeTab({Title = "Tab Local Player", Icon = "rbxassetid://124597459793133"})
+    tbl.Esp = v:MakeTab({Title = "Tab Stats And Esp", Icon = "rbxassetid://7040410130"})
+    tbl.Raids = v:MakeTab({Title = "Tab Fruit And Raid", Icon = "rbxassetid://11155986081"})
+    tbl.Combat = v:MakeTab({Title = "Tab Local Player", Icon = "rbxassetid://13075651575"})
     tbl.Travel = v:MakeTab({Title = "Tab Teleport", Icon = "locate"})
-    tbl.Shop = v:MakeTab({Title = "Tab Shopping", Icon = "rbxassetid://124597459793133"})
-    tbl.Misc = v:MakeTab({Title = "Tab Miscellaneous", Icon = "rbxassetid://124597459793133"})
+    tbl.Shop = v:MakeTab({Title = "Tab Shopping", Icon = "rbxassetid://6031265976"})
+    tbl.Misc = v:MakeTab({Title = "Tab Miscellaneous", Icon = "rbxassetid://10709783577"})
 
     tbl.Info:AddSection("Status Server")
     local v2 = tbl.Info:AddParagraph("Time Zone", "")
@@ -5137,7 +5137,7 @@ tbl.Misc:AddButton({
     Name = "Rain Fruits (Client)",
     Description = "",
     Callback = function()
-        for k, child in pairs(game:GetObjects("rbxassetid://124597459793133")[1]:GetChildren()) do
+        for k, child in pairs(game:GetObjects("rbxassetid://14759368201")[1]:GetChildren()) do
             child.Parent = game.Workspace.Map
             child:MoveTo(plr.Character.PrimaryPart.Position + Vector3.new(math.random(-50, 50), 100, math.random(-50, 50)))
 
@@ -5227,19 +5227,19 @@ local v18 = tbl.Misc:AddToggle({
 
 iceWalk = v18
 
--- tiktok community: live server info (Info tab) + join prompt after execution
-local function TandattiktokInit(UI)
+-- Discord community: live server info (Info tab) + join prompt after execution
+local function TandatDiscordInit(UI)
     local Players = game:GetService("Players")
     local HttpService = game:GetService("HttpService")
     local TweenService = game:GetService("TweenService")
 
     local INVITE_CODE = "Tandat-hub-official-1189265387217490051"
-    local INVITE_URL = "tiktok.com/@tulensemi12/" .. INVITE_CODE
+    local INVITE_URL = "https://discord.gg/" .. INVITE_CODE
     local GUILD_ID = INVITE_CODE:match("(%d+)$")
-    local LOGO = "rbxassetid://124597459793133"
+    local LOGO = "rbxassetid://87008228366461"
 
     local env = (type(getgenv) == "function" and getgenv()) or _G
-    env.TandattiktokInvite = INVITE_URL
+    env.TandatDiscordInvite = INVITE_URL
 
     local info = nil
 
@@ -5266,7 +5266,7 @@ local function TandattiktokInit(UI)
     end
 
     local function fetchInfo()
-        local data = decode(httpGet("https://tiktok.com/api/v9/invites/" .. INVITE_CODE .. "?with_counts=true&with_expiration=true"))
+        local data = decode(httpGet("https://discord.com/api/v9/invites/" .. INVITE_CODE .. "?with_counts=true&with_expiration=true"))
         if data and type(data.guild) == "table" then
             return {
                 name = data.guild.name,
@@ -5275,7 +5275,7 @@ local function TandattiktokInit(UI)
             }
         end
         if GUILD_ID then
-            local widget = decode(httpGet("https://tiktok.com/api/guilds/" .. GUILD_ID .. "/widget.json"))
+            local widget = decode(httpGet("https://discord.com/api/guilds/" .. GUILD_ID .. "/widget.json"))
             if widget and widget.name then
                 return { name = widget.name, online = widget.presence_count }
             end
@@ -5314,7 +5314,7 @@ local function TandattiktokInit(UI)
         return false
     end
 
-    local function jointiktok()
+    local function joinDiscord()
         local opened = false
         local fn = http_request or request or HttpPost or (syn and syn.request)
         if type(fn) == "function" then
@@ -5323,7 +5323,7 @@ local function TandattiktokInit(UI)
                 Method = "POST",
                 Headers = {
                     ["Content-Type"] = "application/json",
-                    ["Origin"] = "https://tiktok.com",
+                    ["Origin"] = "https://discord.com",
                 },
                 Body = HttpService:JSONEncode({
                     cmd = "INVITE_BROWSER",
@@ -5334,7 +5334,7 @@ local function TandattiktokInit(UI)
             opened = ok and type(res) == "table" and (res.StatusCode == nil or res.StatusCode == 200)
         end
         if opened then
-            notify("Opening tiktok to join the server...")
+            notify("Opening Discord to join the server...")
         elseif copyInvite() then
             notify("Invite copied to clipboard: " .. INVITE_URL)
         else
@@ -5344,7 +5344,7 @@ local function TandattiktokInit(UI)
 
     -- Info tab sub category
     UI:AddSection("Our Communities")
-    local NamePara = UI:AddParagraph("tiktok Server", "Loading...")
+    local NamePara = UI:AddParagraph("Discord Server", "Loading...")
     local OnlinePara = UI:AddParagraph("Online Now", "Loading...")
     local MembersPara = UI:AddParagraph("Total Members", "Loading...")
     UI:AddParagraph("Invite Link", INVITE_URL)
@@ -5374,8 +5374,8 @@ local function TandattiktokInit(UI)
     end
 
     UI:AddButton({
-        Name = "Join Our tiktok",
-        Callback = jointiktok,
+        Name = "Join Our Discord",
+        Callback = joinDiscord,
     })
     UI:AddButton({
         Name = "Copy Invite Link",
@@ -5392,7 +5392,7 @@ local function TandattiktokInit(UI)
         Callback = function()
             task.spawn(function()
                 refresh()
-                notify("tiktok server info refreshed")
+                notify("Discord server info refreshed")
             end)
         end,
     })
@@ -5400,7 +5400,7 @@ local function TandattiktokInit(UI)
     -- Join prompt shown after the script is executed
     local function showPrompt()
         local gui = Instance.new("ScreenGui")
-        gui.Name = "TandatHubtiktokPrompt"
+        gui.Name = "TandatHubDiscordPrompt"
         gui.ResetOnSpawn = false
         gui.DisplayOrder = 1000
         gui.IgnoreGuiInset = true
@@ -5439,7 +5439,7 @@ local function TandattiktokInit(UI)
             return l
         end
 
-        label("Join our tiktok!", 12, 24, 18, Color3.fromRGB(255, 255, 255), Enum.Font.GothamBold)
+        label("Join our Discord!", 12, 24, 18, Color3.fromRGB(255, 255, 255), Enum.Font.GothamBold)
         label("Get updates, support and the latest Tandat Hub news with our community.", 40, 40, 13, Color3.fromRGB(180, 184, 200))
         promptStatus = label("Loading server info...", 84, 18, 12, Color3.fromRGB(120, 220, 160), Enum.Font.GothamMedium)
         applyInfo()
@@ -5477,7 +5477,7 @@ local function TandattiktokInit(UI)
 
         yes.MouseButton1Click:Connect(function()
             close()
-            jointiktok()
+            joinDiscord()
         end)
         no.MouseButton1Click:Connect(function()
             close()
@@ -5503,15 +5503,15 @@ local function TandattiktokInit(UI)
 end
 
 task.spawn(function()
-    local ok, err = pcall(TandattiktokInit, tbl.Info)
-    if not ok then warn("[TandatHub][tiktok] failed to start: " .. tostring(err)) end
+    local ok, err = pcall(TandatDiscordInit, tbl.Info)
+    if not ok then warn("[TandatHub][Discord] failed to start: " .. tostring(err)) end
 end)
 
 -- Update Log tab (shows what changed in each script version)
 local function TandatUpdateLogInit(UI)
     local SCRIPT_VERSION = "1.4.0"
     local VERSION_FILE = "TandatHubNextGen_last_version.txt"
-    local LOGO = "rbxassetid://124597459793133"
+    local LOGO = "rbxassetid://87008228366461"
 
     -- Newest first. To publish an update: add a new entry on top and bump SCRIPT_VERSION above.
     local LOG = {
@@ -5555,9 +5555,9 @@ local function TandatUpdateLogInit(UI)
             date = "2026-11-28",
             Added = {
                 "Secret Quest tab: Auto Secret Quest with status, automation, settings, quest selection and one sub category per island",
-                "tiktok webhooks (Misc tab): Mirage Island, Full Moon, Kitsune Island, Fruit Spawned and Boss Spawned with per-event toggles",
-                "Our Communities (Info tab): live tiktok online/member counts with Join, Copy Invite and Refresh buttons",
-                "Join tiktok prompt after execution with Yes / Hell nah buttons",
+                "Discord webhooks (Misc tab): Mirage Island, Full Moon, Kitsune Island, Fruit Spawned and Boss Spawned with per-event toggles",
+                "Our Communities (Info tab): live Discord online/member counts with Join, Copy Invite and Refresh buttons",
+                "Join Discord prompt after execution with Yes / Hell nah buttons",
                 "Your Time & Date (Info tab): local time, date, day, timezone, UTC time and session time",
                 "Update Log tab",
             },
@@ -5721,7 +5721,7 @@ task.spawn(function()
     if not ok then warn("[TandatHub][Time] failed to start: " .. tostring(err)) end
 end)
 
--- tiktok webhooks (Mirage / Full Moon / Kitsune / Fruit / Boss) - from webhooks_updated.lua
+-- Discord webhooks (Mirage / Full Moon / Kitsune / Fruit / Boss) - from webhooks_updated.lua
 local function TandatWebhooksInit(UI)
     local Players = game:GetService("Players")
     local HttpService = game:GetService("HttpService")
@@ -5729,15 +5729,15 @@ local function TandatWebhooksInit(UI)
     local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
     local NameHub = "Tandat Hub"
-    local avatar = "https://media.tiktokapp.net/attachments/1191417841157689426/1191692762672803870/TandatHub.png?ex=65f96bdf&is=65e6f6df&hm=944e2f3e35798b1a59598736d940c36dd3682d68a57d3ce81ae1e804f3b5d6de&format=webp&quality=lossless&width=441&height=441&"
+    local avatar = "https://media.discordapp.net/attachments/1191417841157689426/1191692762672803870/TandatHub.png?ex=65f96bdf&is=65e6f6df&hm=944e2f3e35798b1a59598736d940c36dd3682d68a57d3ce81ae1e804f3b5d6de&format=webp&quality=lossless&width=441&height=441&"
     local env = (type(getgenv) == "function" and getgenv()) or _G
 
     -- getgenv(). Url Webhook
-    env.WebhookMirageIsland = "https://tiktok.com/api/webhooks/1192098702421143682/wHF-PTFX2pHksRpCDz_YOlxZKh4mtPL413OlmFaC-DsAV0sEt1DA5uYfIWUi2Vu-CJOW" -- url mirage island webhook
-    env.WebhookFullMoon = "https://tiktok.com/api/webhooks/1192098284525854760/CL0jUG1Pv7JWnj4Lyj5LmBzs0DitpUx17W7YWCnitfzyaMN_i5273g0GZvM_go-xbXZc" -- Url Full Moon Webhook
-    env.KitsuneIslandWebhook = "https://tiktok.com/api/webhooks/1192099417759678535/7Y9aVzGk1DA1zEk6Dp-4rq-Er733yR-stPuf-FNyb0RiAsv6S42QL0DDGcXfoxEWP4fx" -- Url Kitsune Webhook
-    env.FruitSpawned = "https://tiktok.com/api/webhooks/1214957295855992914/tQMLUBEUM8CTmk6kK6H7_Ray71jOHiHizyfKlYCRJ0aD4-wyY05rlNi_VgW1QyXIYdrn" -- Url Fruit Spawned Webhook
-    env.BossSpawned = "https://tiktok.com/api/webhooks/1214957596860096592/UDfhSpl5uuEId3BnymSeQBW8vbAJ64GztiBxzkdfVMun8A2ohGIgd7yMH5-Qof4Xpnfe" -- Url Boss Spawned webhook
+    env.WebhookMirageIsland = "https://discord.com/api/webhooks/1192098702421143682/wHF-PTFX2pHksRpCDz_YOlxZKh4mtPL413OlmFaC-DsAV0sEt1DA5uYfIWUi2Vu-CJOW" -- url mirage island webhook
+    env.WebhookFullMoon = "https://discord.com/api/webhooks/1192098284525854760/CL0jUG1Pv7JWnj4Lyj5LmBzs0DitpUx17W7YWCnitfzyaMN_i5273g0GZvM_go-xbXZc" -- Url Full Moon Webhook
+    env.KitsuneIslandWebhook = "https://discord.com/api/webhooks/1192099417759678535/7Y9aVzGk1DA1zEk6Dp-4rq-Er733yR-stPuf-FNyb0RiAsv6S42QL0DDGcXfoxEWP4fx" -- Url Kitsune Webhook
+    env.FruitSpawned = "https://discord.com/api/webhooks/1214957295855992914/tQMLUBEUM8CTmk6kK6H7_Ray71jOHiHizyfKlYCRJ0aD4-wyY05rlNi_VgW1QyXIYdrn" -- Url Fruit Spawned Webhook
+    env.BossSpawned = "https://discord.com/api/webhooks/1214957596860096592/UDfhSpl5uuEId3BnymSeQBW8vbAJ64GztiBxzkdfVMun8A2ohGIgd7yMH5-Qof4Xpnfe" -- Url Boss Spawned webhook
 
     local PlaceId = game.PlaceId
     local W3 = PlaceId == 7449423635
@@ -5923,10 +5923,10 @@ local function TandatWebhooksInit(UI)
     end
 
     -- Tandat Hub UI (Misc tab sub category)
-    UI:AddSection("tiktok Webhooks")
+    UI:AddSection("Discord Webhooks")
     UI:AddToggle({
         Name = "Send Server Webhooks",
-        Description = "Post Mirage, Moon, Kitsune, Fruit and Boss finds to tiktok",
+        Description = "Post Mirage, Moon, Kitsune, Fruit and Boss finds to Discord",
         Default = Enabled.Master,
         Callback = function(value) Enabled.Master = value == true end,
     })
@@ -15733,6 +15733,6 @@ end)
 v:Notify({
     Title = "Tandat Hub Next Gen",
     Content = "Tandat Hub Next Gen loaded",
-    Image = "rbxassetid://124597459793133",
+    Image = "rbxassetid://87008228366461",
     Duration = 5,
 })
